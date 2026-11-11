@@ -48,6 +48,14 @@ These tables are generated from `feeds.opml`.
 | [This Week in 4n6](https://thisweekin4n6.com) ([feed](https://thisweekin4n6.com/feed/)) | Weekly index of DFIR posts, tools and malware analysis. |
 | [Unsupervised Learning (Daniel Miessler)](https://danielmiessler.com) ([feed](https://danielmiessler.com/feed.rss)) | Commentary on security and AI from Daniel Miessler. |
 
+### Newsletters
+
+| Feed | Why it's here |
+|---|---|
+| [TLDR InfoSec](https://tldr.tech/infosec) ([feed](https://tldr.tech/api/rss/infosec)) | Daily cybersecurity news and research headlines from TLDR. |
+| [TLDR DevOps](https://tldr.tech/devops) ([feed](https://tldr.tech/api/rss/devops)) | A concise newsletter on DevOps, cloud infrastructure and developer tooling. |
+| [TLDR AI](https://tldr.tech/ai) ([feed](https://tldr.tech/api/rss/ai)) | A concise newsletter on artificial intelligence research, products and industry news. |
+
 ### Core - Cloud & Kubernetes
 
 | Feed | Why it's here |

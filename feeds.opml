@@ -14,6 +14,11 @@
       <outline type="rss" text="This Week in 4n6" title="This Week in 4n6" xmlUrl="https://thisweekin4n6.com/feed/" htmlUrl="https://thisweekin4n6.com" description="Weekly index of DFIR posts, tools and malware analysis."/>
       <outline type="rss" text="Unsupervised Learning (Daniel Miessler)" title="Unsupervised Learning (Daniel Miessler)" xmlUrl="https://danielmiessler.com/feed.rss" htmlUrl="https://danielmiessler.com" description="Commentary on security and AI from Daniel Miessler."/>
     </outline>
+    <outline text="Newsletters" title="Newsletters">
+      <outline type="rss" text="TLDR InfoSec" title="TLDR InfoSec" xmlUrl="https://tldr.tech/api/rss/infosec" htmlUrl="https://tldr.tech/infosec" description="Daily cybersecurity news and research headlines from TLDR."/>
+      <outline type="rss" text="TLDR DevOps" title="TLDR DevOps" xmlUrl="https://tldr.tech/api/rss/devops" htmlUrl="https://tldr.tech/devops" description="A concise newsletter on DevOps, cloud infrastructure and developer tooling."/>
+      <outline type="rss" text="TLDR AI" title="TLDR AI" xmlUrl="https://tldr.tech/api/rss/ai" htmlUrl="https://tldr.tech/ai" description="A concise newsletter on artificial intelligence research, products and industry news."/>
+    </outline>
     <outline text="Core - Cloud &amp; Kubernetes" title="Core - Cloud &amp; Kubernetes">
       <outline type="rss" text="Wiz Blog" title="Wiz Blog" xmlUrl="https://www.wiz.io/feed/rss.xml" htmlUrl="https://www.wiz.io/blog" description="Cloud vulnerability research and incident write-ups, mixed with product posts."/>
       <outline type="rss" text="Datadog Security Labs" title="Datadog Security Labs" xmlUrl="https://securitylabs.datadoghq.com/rss/feed.xml" htmlUrl="https://securitylabs.datadoghq.com" description="Cloud attack techniques and threat research, often with open-source tooling."/>
